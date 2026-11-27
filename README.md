@@ -22,7 +22,7 @@
   <a href="https://github.com/darlanmnunes/map-projections-notebooks/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/darlanmnunes/map-projections-notebooks?label=vers%C3%A3o&color=1F3864"></a>
   <a href="https://darlanmnunes.github.io/map-projections-notebooks/"><img alt="Notebooks no navegador" src="https://img.shields.io/badge/notebooks-no%20navegador-8C1A1D"></a>
   <img alt="6 aulas teóricas e 1 prática" src="https://img.shields.io/badge/notebooks-6%20te%C3%B3ricas%20%7C%201%20pr%C3%A1tica-C9A227">
-  <img alt="DOI a ser atribuído na primeira versão" src="https://img.shields.io/badge/DOI-na%20primeira%20vers%C3%A3o-0F6FB6">
+  <a href="https://doi.org/10.5281/zenodo.24586031"><img alt="DOI 10.5281/zenodo.24586031" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24586031-0F6FB6"></a>
   <img alt="Licenças: MIT (código) e CC BY-NC 4.0 (conteúdo)" src="https://img.shields.io/badge/licen%C3%A7as-MIT%20%2B%20CC%20BY--NC%204.0-56607A">
 </p>
 
@@ -138,10 +138,11 @@ resultados (`resultados/`) são gerados na execução e não são versionados.
 
 > Nunes, D. M. (2026). *Projeções Cartográficas em código: notebooks Python de apoio às aulas
 > teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas (UFV)* (versão 1.0.0)
-> [Software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> [Software]. Zenodo. https://doi.org/10.5281/zenodo.24586031
 
-O DOI será atribuído pelo Zenodo na primeira versão publicada. O GitHub também gera a citação a
-partir do arquivo [`CITATION.cff`](CITATION.cff) (botão "Cite this repository").
+O DOI acima (10.5281/zenodo.24586031) reúne todas as versões e leva sempre à mais recente. Para citar
+exatamente a versão 1.0.0, use https://doi.org/10.5281/zenodo.24586032. O GitHub também gera a citação a partir
+do arquivo [`CITATION.cff`](CITATION.cff) (botão "Cite this repository").
 
 ## Autor
 
