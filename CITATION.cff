@@ -4,7 +4,7 @@ type: software
 title: "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas (UFV)"
 abstract: "Cadernos Jupyter de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas, do curso de graduação em Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa. Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss."
 version: "1.0.0"
-date-released: "2026-11-26"
+date-released: "2026-11-27"
 license:
   - MIT
   - CC-BY-NC-4.0

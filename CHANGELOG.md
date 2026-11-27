@@ -3,10 +3,9 @@
 As versões seguem o formato `MAIOR.MENOR.CORREÇÃO`. Cada versão publicada no GitHub recebe um DOI
 próprio no Zenodo; o DOI de todas as versões aponta sempre para a mais recente.
 
-## [Não publicado]
+## [1.0.0] - 2026-11-27
 
-Primeira organização do repositório (novembro de 2026), a publicar como `v1.0.0` depois de ligado
-ao Zenodo.
+Primeira versão publicada, arquivada no Zenodo.
 
 ### Conteúdo
 
