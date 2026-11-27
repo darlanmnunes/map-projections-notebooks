@@ -1,0 +1,26 @@
+Projeções Cartográficas em código (EAM 431, UFV)
+Copyright (c) 2026 Darlan Miranda Nunes
+
+Licenças deste repositório
+- Código (células Python, workflow, index.html, arquivos de ambiente): MIT (LICENSE).
+- Conteúdo didático (textos dos notebooks, figuras e tabelas geradas, READMEs): CC BY-NC 4.0
+  (LICENSE-CONTEUDO).
+
+Dados e recursos de terceiros, fora das licenças acima
+(nenhum deles é distribuído neste repositório)
+
+1. IBGE, malha das unidades da federação, edição 2025 (BR_UF_2025.zip)
+   Usada na prática 03. Não é distribuída aqui: o notebook a baixa do IBGE na execução.
+   Página: https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/15774-malhas.html
+   Fonte: Instituto Brasileiro de Geografia e Estatística (IBGE), Malhas Territoriais, 2025.
+
+2. Natural Earth (contornos de terras, países e estados, 1:110 m e 1:50 m)
+   Baixados da internet pelos notebooks na execução; não são distribuídos aqui.
+   https://www.naturalearthdata.com/ (domínio público)
+
+3. Logotipo da UFV exibido no notebook da prática 03
+   Carregado do site da UFV; marca institucional, não coberta pelas licenças deste repositório.
+
+Roteiros de outros autores
+Roteiros de aulas práticas escritos por outros autores ou em coautoria, se forem
+incluídos na pasta praticas/, serão listados aqui com a autoria e a licença de cada um.

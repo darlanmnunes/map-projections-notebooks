@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeções Cartográficas em código | EAM 431 · UFV</title>
+<meta name="description" content="Notebooks Python de apoio às aulas teóricas da disciplina EAM 431, Projeções Cartográficas (UFV).">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d2125; --muted: #5b6470; --line: #e2ded6;
+    --card: #ffffff; --accent: #0b5e4a; --accent-soft: #e3f0eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a; --fg: #e8e6e1; --muted: #a3abb5; --line: #2c3238;
+      --card: #1b1f23; --accent: #6cc4a8; --accent-soft: #1f3a32;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 56px 24px 72px; }
+  .kicker { color: var(--muted); font-size: 15px; margin: 0 0 8px; letter-spacing: .02em; }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -.01em; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 680px; margin: 0 0 24px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; color: var(--muted); margin-bottom: 48px; }
+  .meta a { color: var(--accent); }
+  h2 { font-size: 26px; line-height: 1.25; margin: 48px 0 16px; padding-top: 24px; border-top: 1px solid var(--line); }
+  ol.nbs { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .nb {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px 20px; display: grid; grid-template-columns: 64px 1fr; gap: 4px 16px;
+  }
+  .num {
+    grid-row: span 3; align-self: start; text-align: center; font-weight: 700;
+    font-size: 15px; color: var(--accent); background: var(--accent-soft);
+    border-radius: 8px; padding: 10px 0; line-height: 1.2;
+  }
+  .num small { display: block; font-weight: 500; font-size: 12px; }
+  .nb h3 { margin: 0; font-size: 20px; line-height: 1.3; }
+  .nb p { margin: 0; color: var(--muted); font-size: 15px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; margin-top: 6px; }
+  .links a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .links a:hover, .links a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  ul.plain, ol.steps { padding-left: 22px; }
+  ol.steps li { margin-bottom: 6px; }
+  .note { color: var(--muted); font-size: 15px; max-width: 680px; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  footer a { color: var(--accent); }
+  @media (max-width: 520px) { .nb { grid-template-columns: 1fr; } .num { grid-row: auto; justify-self: start; padding: 6px 12px; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">EAM 431 · Projeções Cartográficas · Engenharia de Agrimensura e Cartográfica · UFV</p>
+  <h1>Projeções Cartográficas em código</h1>
+  <p class="lead">Notebooks Python que refazem os cálculos e as figuras das aulas teóricas. Cada fórmula é programada à mão e conferida com o <code>pyproj</code> (PROJ). Os números dos exemplos do livro saem daqui.</p>
+  <div class="meta">
+    <span>Prof. Dr. Darlan Miranda Nunes · Viçosa, MG, 2026</span>
+    <a href="https://github.com/darlanmnunes/map-projections-notebooks">Repositório no GitHub</a>
+    <span>DOI: a definir</span>
+  </div>
+
+  <h2>Aulas teóricas</h2>
+  <ol class="nbs">
+    <li class="nb">
+      <div class="num">06<small>aula</small></div>
+      <h3>Projeções equidistantes</h3>
+      <p>Azimutais (Postel, ortográfica), equirretangular, Cassini-Soldner e cônica equidistante, com o exemplo de Viçosa. Livro: capítulos 8 e 11.</p>
+      <div class="links">
+        <a href="aulas/aula06_equidistantes/EAM431_pratica_aula06_20262_Equidistantes.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula06_equidistantes/EAM431_pratica_aula06_20262_Equidistantes.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula06_equidistantes">Arquivos</a>
+      </div>
+    </li>
+    <li class="nb">
+      <div class="num">07<small>aula</small></div>
+      <h3>Projeções equivalentes</h3>
+      <p>Fator de área pelas QFG, esfera autálica, Albers (SIRGAS 2000 / Brazil Albers), cilíndricas, Lambert azimutal, Bonne, Sanson-Flamsteed, Werner e Mollweide. Livro: capítulo 9.</p>
+      <div class="links">
+        <a href="aulas/aula07_equivalentes/EAM431_pratica_aula07_20262_Equivalentes.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula07_equivalentes/EAM431_pratica_aula07_20262_Equivalentes.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula07_equivalentes">Arquivos</a>
+      </div>
+    </li>
+    <li class="nb">
+      <div class="num">08<small>aula</small></div>
+      <h3>Projeções conformes</h3>
+      <p>Latitude isométrica e Cauchy-Riemann, esfera de Gauss, Lambert, Mercator e loxodromia, estereográfica polar e UPS, transversa de Mercator. Livro: capítulo 10.</p>
+      <div class="links">
+        <a href="aulas/aula08_conformes/EAM431_pratica_aula08_20262_Conformes.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula08_conformes/EAM431_pratica_aula08_20262_Conformes.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula08_conformes">Arquivos</a>
+      </div>
+    </li>
+    <li class="nb">
+      <div class="num">09<small>aula</small></div>
+      <h3>Sistemas TM: UTM, RTM e LTM</h3>
+      <p>Fusos, fator de escala e linhas de secância, convergência meridiana, problemas direto e inverso e comparação UTM × RTM × LTM em Minas Gerais. Livro: capítulos 13 e 14.</p>
+      <div class="links">
+        <a href="aulas/aula09_sistemas_tm/EAM431_pratica_aula09_20262_TM_UTM.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula09_sistemas_tm/EAM431_pratica_aula09_20262_TM_UTM.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula09_sistemas_tm">Arquivos</a>
+      </div>
+    </li>
+    <li class="nb">
+      <div class="num">10<small>aula</small></div>
+      <h3>Transporte de coordenadas no UTM</h3>
+      <p>Fatores de altitude, de escala da linha e combinado; redução angular ψ; problemas direto e inverso na grade, conferidos com a geodésica de Karney. Livro: capítulo 15.</p>
+      <div class="links">
+        <a href="aulas/aula10_transporte_coordenadas/EAM431_pratica_aula10_20262_Transporte_UTM.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula10_transporte_coordenadas/EAM431_pratica_aula10_20262_Transporte_UTM.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula10_transporte_coordenadas">Arquivos</a>
+      </div>
+    </li>
+    <li class="nb">
+      <div class="num">11<small>aula</small></div>
+      <h3>Sistemas de coordenadas locais</h3>
+      <p>Terna topocêntrica, plano tangente × elipsoide, fator de elevação e a passagem do UTM ao STL em Viçosa, com figuras 3D. Livro: capítulo 16.</p>
+      <div class="links">
+        <a href="aulas/aula11_sistemas_locais/EAM431_pratica_aula11_20262_Sistemas_Locais.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula11_sistemas_locais/EAM431_pratica_aula11_20262_Sistemas_Locais.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/aulas/aula11_sistemas_locais">Arquivos</a>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Aulas práticas</h2>
+  <ol class="nbs">
+    <li class="nb">
+      <div class="num">03<small>prática</small></div>
+      <h3>Projeções customizadas em Python</h3>
+      <p>CRS por WKT, quantidades fundamentais de Gauss calculadas numericamente e áreas das UFs em Albers × Policônica. Livro: capítulos 5, 6 e 9.</p>
+      <div class="links">
+        <a href="praticas/pratica03_projecoes_customizadas/EAM431_pratica03_20262_v2_corrigido.html">Ler no navegador</a>
+        <a href="https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/praticas/pratica03_projecoes_customizadas/EAM431_pratica03_20262_v2_corrigido.ipynb">Abrir no Colab</a>
+        <a href="https://github.com/darlanmnunes/map-projections-notebooks/tree/main/praticas/pratica03_projecoes_customizadas">Arquivos</a>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Como usar no Colab</h2>
+  <ol class="steps">
+    <li>Clique em <strong>Abrir no Colab</strong> no notebook desejado. Basta uma conta Google.</li>
+    <li>No Colab, escolha <strong>Arquivo → Salvar uma cópia no Drive</strong>. A cópia vai para a pasta <code>Colab Notebooks</code> do seu Drive e é sua: trabalhe nela.</li>
+    <li>Execute as células em ordem. Os dados são baixados pelo próprio notebook.</li>
+  </ol>
+  <p class="note">Arquivos gerados na execução somem quando a sessão do Colab termina; baixe-os pelo painel Arquivos ou salve-os no seu Drive. Quando um notebook for atualizado, abra-o de novo pelo botão e salve outra cópia.</p>
+
+  <h2>Material relacionado</h2>
+  <ul class="plain">
+    <li><a href="https://darlanmnunes.github.io/map-projections-repo/">Projeções Cartográficas em movimento</a>: vídeos animados das aulas (DOI <a href="https://doi.org/10.5281/zenodo.24574295">10.5281/zenodo.24574295</a>).</li>
+    <li><a href="https://darlanmnunes.github.io/simul_projcarto/">Simulador de projeções</a>: reticulado e indicatrizes de Tissot em tempo real.</li>
+  </ul>
+
+  <footer>
+    <p>Código sob a licença MIT; textos, figuras e tabelas sob CC BY-NC 4.0. Dados do IBGE e do Natural Earth seguem as licenças das fontes.</p>
+    <p>Para citar: Nunes, D. M. (2026). <em>Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas da disciplina EAM 431 (UFV)</em>. Zenodo. DOI a definir.</p>
+  </footer>
+</main>
+</body>
+</html>

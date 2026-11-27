@@ -1,0 +1,41 @@
+{
+  "title": "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas da disciplina EAM 431, Projeções Cartográficas (UFV)",
+  "upload_type": "software",
+  "description": "<p>Cadernos Jupyter que acompanham as aulas teóricas de Projeções Cartográficas (EAM 431) do curso de Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa e o livro <em>Projeções Cartográficas: da teoria das distorções às aplicações em engenharia e geociências</em> (Série Didática da Editora UFV). Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss.</p><p>Notebooks no navegador: https://darlanmnunes.github.io/map-projections-notebooks/</p><p>Licenças: o conteúdo didático (textos dos notebooks, figuras e tabelas geradas) está sob CC BY-NC 4.0; o código está sob a licença MIT. Os dados do IBGE e do Natural Earth seguem as licenças das fontes. Detalhes no arquivo NOTICE.</p>",
+  "creators": [
+    {
+      "name": "Nunes, Darlan Miranda",
+      "orcid": "0000-0001-5566-7919",
+      "affiliation": "Universidade Federal de Viçosa, Departamento de Engenharia Civil"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "language": "por",
+  "keywords": [
+    "projeções cartográficas",
+    "cartografia",
+    "geodésia",
+    "Jupyter",
+    "Python",
+    "pyproj",
+    "teoria das distorções",
+    "UTM",
+    "transporte de coordenadas",
+    "sistema topográfico local",
+    "material didático",
+    "Engenharia de Agrimensura e Cartográfica"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24574295",
+      "relation": "isRelatedTo",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://darlanmnunes.github.io/simul_projcarto/",
+      "relation": "isRelatedTo",
+      "scheme": "url"
+    }
+  ]
+}

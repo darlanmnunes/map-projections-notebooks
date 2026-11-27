@@ -1,0 +1,26 @@
+# Saídas geradas na execução dos notebooks
+figs_aula*/
+resultados/
+base_dados/
+**/BR_UF_2025/
+
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e Google Drive
+.DS_Store
+Icon?
+*.gdoc
+*.gsheet
+~$*
+
+# Site montado localmente
+_site/
+
+# Ferramentas do editor
+.impeccable/
+.vscode/
