@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Se usar este material, cite-o conforme os metadados abaixo."
 type: software
-title: "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas da disciplina EAM 431, Projeções Cartográficas (UFV)"
-abstract: "Cadernos Jupyter que acompanham as aulas teóricas de Projeções Cartográficas do curso de Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa e o livro Projeções Cartográficas: da teoria das distorções às aplicações em engenharia e geociências. Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss."
+title: "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas (UFV)"
+abstract: "Cadernos Jupyter de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas, do curso de graduação em Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa. Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss."
 version: "1.0.0"
 date-released: "2026-11-26"
 license:
@@ -15,7 +15,7 @@ authors:
     given-names: "Darlan Miranda"
     orcid: "https://orcid.org/0000-0001-5566-7919"
     email: "darlan.nunes@ufv.br"
-    affiliation: "Universidade Federal de Viçosa, Departamento de Engenharia Civil"
+    affiliation: "Setor de Engenharia de Agrimensura e Cartográfica, Departamento de Engenharia Civil, Universidade Federal de Viçosa"
 keywords:
   - projeções cartográficas
   - cartografia

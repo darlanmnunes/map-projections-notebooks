@@ -1,9 +1,7 @@
 # Aula 06: Projeções equidistantes
 
 Notebook: [`EAM431_pratica_aula06_20262_Equidistantes.ipynb`](EAM431_pratica_aula06_20262_Equidistantes.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula06_equidistantes/EAM431_pratica_aula06_20262_Equidistantes.ipynb)
-
-Capítulos do livro: 8 (Projeções azimutais) e 11 (Projeções equidistantes, policônicas e de compromisso).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula06_equidistantes/EAM431_pratica_aula06_20262_Equidistantes.ipynb)
 
 Este notebook reproduz, passo a passo, **os cálculos e as figuras da nota de aula 06 (Projeções Equidistantes)**. Cada parte indica os slides a que corresponde. Cada número da aula pode ser recalculado, conferido por um segundo caminho e, depois, alterado.
 

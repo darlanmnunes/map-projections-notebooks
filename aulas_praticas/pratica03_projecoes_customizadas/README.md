@@ -1,10 +1,7 @@
 # Prática 03: Projeções customizadas em Python
 
 Notebook: [`EAM431_pratica03_20262_v2_corrigido.ipynb`](EAM431_pratica03_20262_v2_corrigido.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/praticas/pratica03_projecoes_customizadas/EAM431_pratica03_20262_v2_corrigido.ipynb)
-
-Capítulos do livro: 5 (Geometria diferencial aplicada: as quantidades fundamentais de Gauss),
-6 (Coeficientes de escala e deformações) e 9 (Projeções equivalentes).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_praticas/pratica03_projecoes_customizadas/EAM431_pratica03_20262_v2_corrigido.ipynb)
 
 Pergunta que orienta a prática: por que dois sistemas de projeção diferentes, aplicados ao mesmo
 dado, produzem áreas diferentes, e qual deles está certo? A prática constrói um CRS personalizado

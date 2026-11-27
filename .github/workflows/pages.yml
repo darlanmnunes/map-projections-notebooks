@@ -33,7 +33,8 @@ jobs:
         run: |
           mkdir _site
           cp index.html _site/
-          for nb in aulas/*/*.ipynb praticas/*/*.ipynb; do
+          cp -r assets _site/
+          for nb in aulas_teoricas/*/*.ipynb aulas_praticas/*/*.ipynb; do
             dir="_site/$(dirname "$nb")"
             mkdir -p "$dir"
             jupyter nbconvert --to html --template lab --output-dir "$dir" "$nb"

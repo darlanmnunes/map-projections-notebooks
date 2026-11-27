@@ -1,9 +1,7 @@
 # Aula 07: Projeções equivalentes
 
 Notebook: [`EAM431_pratica_aula07_20262_Equivalentes.ipynb`](EAM431_pratica_aula07_20262_Equivalentes.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula07_equivalentes/EAM431_pratica_aula07_20262_Equivalentes.ipynb)
-
-Capítulos do livro: 9 (Projeções equivalentes).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula07_equivalentes/EAM431_pratica_aula07_20262_Equivalentes.ipynb)
 
 Este notebook reproduz, passo a passo, todos os cálculos e figuras usados na Aula 07. Cada valor que aparece nos slides é recalculado aqui, de duas formas sempre que possível: pelas fórmulas da aula, escritas à mão em Python, e pelo `pyproj`, que serve como verificação independente.
 

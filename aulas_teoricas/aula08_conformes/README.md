@@ -1,9 +1,7 @@
 # Aula 08: Projeções conformes
 
 Notebook: [`EAM431_pratica_aula08_20262_Conformes.ipynb`](EAM431_pratica_aula08_20262_Conformes.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula08_conformes/EAM431_pratica_aula08_20262_Conformes.ipynb)
-
-Capítulos do livro: 10 (Projeções conformes).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula08_conformes/EAM431_pratica_aula08_20262_Conformes.ipynb)
 
 Este notebook reproduz os cálculos e as figuras da Aula 08. Cada valor que aparece nos slides é recalculado aqui de duas formas sempre que possível: pelas fórmulas da aula, escritas em Python, e pelo `pyproj`, que funciona como verificação independente.
 

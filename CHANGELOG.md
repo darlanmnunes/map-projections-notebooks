@@ -10,21 +10,25 @@ ao Zenodo.
 
 ### Conteúdo
 
-- Notebooks de apoio às aulas teóricas 06 a 11 (2026/2): equidistantes, equivalentes, conformes,
-  sistemas TM, transporte de coordenadas no UTM e sistemas de coordenadas locais. Copiados sem
-  alteração, com as saídas salvas.
-- Notebook da prática 03 (2026/2, v2), na versão corrigida em 2026: fator de área do Web Mercator
-  (sec² φ) na Observação da célula 26.
+- Notebooks de apoio às aulas teóricas 06 a 11 (2026/2), em `aulas_teoricas/`: equidistantes,
+  equivalentes, conformes, sistemas TM, transporte de coordenadas no UTM e sistemas de coordenadas
+  locais. Salvos com as saídas.
+- Notebook da prática 03 (2026/2, v2), em `aulas_praticas/`, na versão corrigida em 2026: fator de
+  área do Web Mercator (sec² φ) na Observação da célula 26.
 
 ### Adaptações para o repositório
 
 - Prática 03: download automático da malha das UFs do IBGE no lugar da leitura no Drive do
   professor; montagem do Drive tornada opcional; selo de licença alinhado a CC BY-NC 4.0. Detalhes
-  em `praticas/pratica03_projecoes_customizadas/README.md`.
+  em `aulas_praticas/pratica03_projecoes_customizadas/README.md`.
+- Aulas 07 a 10: separador do cabeçalho do notebook trocado por " | ". Nenhuma outra célula foi
+  alterada.
 
 ### Infraestrutura
 
-- README geral e um README por pasta, com a correspondência entre aulas e capítulos do livro.
-- Página no GitHub Pages com os notebooks convertidos em HTML e links para o Colab.
+- README geral, no padrão do repositório dos vídeos da disciplina, e um README por pasta, com as
+  partes de cada notebook e os slides correspondentes.
+- Página no GitHub Pages com a identidade visual da disciplina, miniaturas tiradas das figuras dos
+  próprios notebooks, os notebooks convertidos em HTML e links para o Colab.
 - `CITATION.cff`, `.zenodo.json`, licenças MIT (código) e CC BY-NC 4.0 (conteúdo), `NOTICE`.
 - `requirements.txt` e `environment.yml`.

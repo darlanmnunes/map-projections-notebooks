@@ -1,9 +1,7 @@
 # Aula 11: Sistemas de coordenadas locais
 
 Notebook: [`EAM431_pratica_aula11_20262_Sistemas_Locais.ipynb`](EAM431_pratica_aula11_20262_Sistemas_Locais.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula11_sistemas_locais/EAM431_pratica_aula11_20262_Sistemas_Locais.ipynb)
-
-Capítulos do livro: 16 (Sistemas de coordenadas locais).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula11_sistemas_locais/EAM431_pratica_aula11_20262_Sistemas_Locais.ipynb)
 
 Este notebook reproduz os cálculos e as figuras da Aula 11. As fórmulas da aula são programadas em Python e conferidas com o `pyproj`: a terna topocêntrica pelo `+proj=topocentric` do PROJ, a TM pelo `Proj` (Poder/Engsager) e as geodésicas pelo `Geod` (Karney, 2013).
 

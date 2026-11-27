@@ -1,9 +1,7 @@
 # Aula 10: Transporte de coordenadas no sistema UTM
 
 Notebook: [`EAM431_pratica_aula10_20262_Transporte_UTM.ipynb`](EAM431_pratica_aula10_20262_Transporte_UTM.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula10_transporte_coordenadas/EAM431_pratica_aula10_20262_Transporte_UTM.ipynb)
-
-Capítulos do livro: 15 (Transporte de coordenadas no sistema UTM).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula10_transporte_coordenadas/EAM431_pratica_aula10_20262_Transporte_UTM.ipynb)
 
 Este notebook reproduz os cálculos e as figuras da Aula 10. As fórmulas da aula são programadas em Python e cada resultado é conferido com o `pyproj`: o `Geod` resolve a geodésica no elipsoide GRS80 (Karney, 2013) e o `Proj` faz a TM exata (Poder/Engsager). Assim, o transporte feito "na grade" pode ser comparado com o mesmo problema resolvido diretamente no elipsoide.
 

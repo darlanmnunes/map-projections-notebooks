@@ -1,12 +1,12 @@
 {
-  "title": "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas da disciplina EAM 431, Projeções Cartográficas (UFV)",
+  "title": "Projeções Cartográficas em código: notebooks Python de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas (UFV)",
   "upload_type": "software",
-  "description": "<p>Cadernos Jupyter que acompanham as aulas teóricas de Projeções Cartográficas (EAM 431) do curso de Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa e o livro <em>Projeções Cartográficas: da teoria das distorções às aplicações em engenharia e geociências</em> (Série Didática da Editora UFV). Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss.</p><p>Notebooks no navegador: https://darlanmnunes.github.io/map-projections-notebooks/</p><p>Licenças: o conteúdo didático (textos dos notebooks, figuras e tabelas geradas) está sob CC BY-NC 4.0; o código está sob a licença MIT. Os dados do IBGE e do Natural Earth seguem as licenças das fontes. Detalhes no arquivo NOTICE.</p>",
+  "description": "<p>Cadernos Jupyter de apoio às aulas teóricas e práticas da disciplina EAM 431 - Projeções Cartográficas, do curso de graduação em Engenharia de Agrimensura e Cartográfica da Universidade Federal de Viçosa. Cada notebook refaz os cálculos e as figuras de uma aula: as fórmulas são programadas em Python e os resultados são conferidos com o pyproj (PROJ). Cobre projeções equidistantes, equivalentes e conformes, os sistemas TM (UTM, RTM e LTM), o transporte de coordenadas UTM, os sistemas de coordenadas locais e uma prática de projeções customizadas com cálculo numérico das quantidades fundamentais de Gauss.</p><p>Notebooks no navegador: https://darlanmnunes.github.io/map-projections-notebooks/</p><p>Licenças: o conteúdo didático (textos dos notebooks, figuras e tabelas geradas) está sob CC BY-NC 4.0; o código está sob a licença MIT. Os dados do IBGE e do Natural Earth seguem as licenças das fontes, e os logotipos institucionais não fazem parte do pacote. Detalhes no arquivo NOTICE.</p>",
   "creators": [
     {
       "name": "Nunes, Darlan Miranda",
       "orcid": "0000-0001-5566-7919",
-      "affiliation": "Universidade Federal de Viçosa, Departamento de Engenharia Civil"
+      "affiliation": "Setor de Engenharia de Agrimensura e Cartográfica, Departamento de Engenharia Civil, Universidade Federal de Viçosa"
     }
   ],
   "license": "cc-by-nc-4.0",

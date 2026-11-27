@@ -1,9 +1,7 @@
 # Aula 09: Sistemas de projeção TM (UTM, RTM e LTM)
 
 Notebook: [`EAM431_pratica_aula09_20262_TM_UTM.ipynb`](EAM431_pratica_aula09_20262_TM_UTM.ipynb)  
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas/aula09_sistemas_tm/EAM431_pratica_aula09_20262_TM_UTM.ipynb)
-
-Capítulos do livro: 13 (A projeção transversa de Mercator e o sistema UTM) e 14 (Sistemas RTM, LTM e TM municipais).
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/darlanmnunes/map-projections-notebooks/blob/main/aulas_teoricas/aula09_sistemas_tm/EAM431_pratica_aula09_20262_TM_UTM.ipynb)
 
 Este notebook reproduz os cálculos e as figuras da Aula 09. Cada número dos slides é calculado aqui pelas fórmulas da aula, escritas em Python, e conferido com o `pyproj`, que funciona como verificação independente.
 
